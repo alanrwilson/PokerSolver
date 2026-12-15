@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokersolver"
+version = "0.1.0"
+description = "Heads-up postflop and preflop poker solver (Discounted CFR) with a Tkinter GUI"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+fast = ["numba>=0.60"]
+test = ["pytest>=7"]
+
+[project.scripts]
+pokersolver = "pokersolver.cli:main"
+pokersolver-gui = "pokersolver.gui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["pokersolver*"]
+
+[tool.setuptools.package-data]
+pokersolver = ["data/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

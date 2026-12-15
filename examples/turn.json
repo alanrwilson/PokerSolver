@@ -1,0 +1,12 @@
+{
+  "board": "Ks7d2cTh",
+  "oop_range": "TT-77,A7s,KQ,KJs,KTs,QJs,JTs,T9s,98s,87s",
+  "ip_range": "AA-88,AK,AQ,AJs,KQ,KJs,QJs,JTs",
+  "pot": 15,
+  "stack": 60,
+  "bet_sizes": {"turn": [0.66], "river": [0.75]},
+  "raise_sizes": {"turn": [1.0], "river": []},
+  "max_raises": 1,
+  "iterations": 200,
+  "target": 0.5
+}

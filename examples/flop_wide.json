@@ -1,0 +1,13 @@
+{
+  "board": "Ks7d2c",
+  "oop_range": "JJ-22,ATs-A2s,KTs+,QTs+,J9s+,T9s,98s,87s,76s,65s,AJo,ATo,KQo,KJo,QJo",
+  "ip_range": "AA-22,A2s+,K9s+,Q9s+,J9s+,T8s+,97s+,86s+,75s+,65s,54s,ATo+,KJo+,QJo",
+  "pot": 10,
+  "stack": 50,
+  "bet_sizes": {"flop": [0.33, 0.75], "turn": [0.66], "river": [0.75]},
+  "raise_sizes": {"flop": [1.0], "turn": [1.0], "river": [1.0]},
+  "add_allin": true,
+  "max_raises": 1,
+  "iterations": 200,
+  "target": 1.0
+}
